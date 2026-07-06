@@ -1,50 +1,29 @@
-# Welcome to your Expo app 👋
+# VenaGuard AI 🩸
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A dual-sensor intravenous (IV) drip and flow level monitoring system designed to prevent patient complications and reduce manual monitoring for nursing staff.
 
-## Get started
+![VenaGuard AI Prototype](./assets/venaguard-prototype.jpg)
 
-1. Install dependencies
+## 🚀 The Architecture
+* **Hardware:** ESP32/Arduino microcontroller interfacing with integrated load cells and IR sensors to continuously track fluid weight and drip rates. The physical prototype includes an LCD, buzzer, and LED indicators for local alerts.
+* **Backend:** Real-time data synchronization using Firebase.
+* **Frontend:** Cross-platform mobile monitoring application built with React Native and Expo Go.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Tech Stack
+* **C/C++:** Arduino IDE for hardware logic.
+* **React Native / Expo:** Mobile application development.
+* **Firebase:** Real-time database and backend integration.
 
-2. Start the app
+## ⚙️ Setup Instructions
+### Hardware
+1. Flash the code in `/hardware` to the microcontroller.
+2. Ensure the load cell and IR sensors are wired and the physical rig is calibrated.
 
-   ```bash
-   npx expo start
-   ```
+### Mobile App
+1. Navigate to `/mobile-app` via your terminal.
+2. Run `npm install` to install all dependencies.
+3. Add your Firebase configuration details to the environment variables.
+4. Run `npx expo start` and scan the QR code with the Expo Go app.
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🔮 Future Scope
+The next phase of VenaGuard AI involves transitioning from a passive monitoring prototype into an active, autonomous flow regulation system utilizing a closed-loop control mechanism.
